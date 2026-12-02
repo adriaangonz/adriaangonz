@@ -45,5 +45,5 @@
 
 ### Contacto
 
-[![Instagram](https://img.shields.io/badge/Instagram-@adriaan.gonz-161b22?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/adriaan.gonz/)
+[![Instagram](https://img.shields.io/badge/Instagram-@adriangonzg-161b22?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/adriaan.gonz/)
 [![X](https://img.shields.io/badge/X-@AdriaanGonz-161b22?style=flat-square&logo=x&logoColor=ffffff)](https://twitter.com/AdriaanGonz)
