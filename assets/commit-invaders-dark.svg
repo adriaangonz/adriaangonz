@@ -404,6 +404,7 @@
     <rect x="824.0" y="91.0" width="12" height="12" rx="2.5" fill="#006d32"><animate attributeName="opacity" values="1;1;0.14;0.14;1" keyTimes="0;0.52989;0.53789;0.58261;1" dur="20.60s" repeatCount="indefinite"/></rect>
     <rect x="824.0" y="106.0" width="12" height="12" rx="2.5" fill="#006d32"><animate attributeName="opacity" values="1;1;0.14;0.14;1" keyTimes="0;0.51751;0.52551;0.58261;1" dur="20.60s" repeatCount="indefinite"/></rect>
     <rect x="824.0" y="121.0" width="12" height="12" rx="2.5" fill="#161b22" stroke="#21262d" stroke-width="0.6"/>
+    <rect x="824.0" y="136.0" width="12" height="12" rx="2.5" fill="#161b22" stroke="#21262d" stroke-width="0.6"/>
   </g>
 
   <!-- Lasers and impacts -->
